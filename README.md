@@ -8,7 +8,7 @@ HTML,
 CSS,
 Git and Github,
 Python,
-Javascript,
+Javascript.
 
 ## Education
 - Bachelor of Science in Electronics
