@@ -4,11 +4,11 @@ Welcome to my personal portfolio website, built with HTML and CSS.
 This project showcases my skills, background and the projects I'm most proud of.
 
 ## Skills
--HTML
--CSS
--Git and Github
--Python
--Javascript
+HTML,
+CSS,
+Git and Github,
+Python,
+Javascript,
 
 ## Education
 - Bachelor of Science in Electronics
